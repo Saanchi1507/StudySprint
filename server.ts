@@ -245,14 +245,13 @@ async function startServer() {
         parts: [{ text: m.text }],
       }));
 
-      const stream = await ai.models.generateContentStream({
-        model: 'gemini-4-hydrogen',
-        contents,
-        config: {
-          systemInstruction: buildSystemInstruction(body?.studyContext),
-          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
-        },
-      });
+          const stream = await ai.models.generateContentStream({
+      model: 'gemini-2.5-flash',
+      contents,
+      config: {
+        systemInstruction: buildSystemInstruction(body?.studyContext),
+      },
+    });
 
       for await (const chunk of stream) {
         if (clientClosed) break;

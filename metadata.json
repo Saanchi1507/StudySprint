@@ -1,0 +1,8 @@
+{
+  "name": "Study Sprint with AI Chatbot",
+  "description": "A browser-based smart study planner to log study sessions, track weekly study-hours goals, identify weaker or neglected subjects, and act on smart date-aware revision alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

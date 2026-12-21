@@ -35,7 +35,7 @@ Bonus Feature
 ![StudySprint Desktop View](./desktop.png)
 
 ### Mobile View
-![StudySprint Mobile View](./mobile.png)
+<img src="./mobile.png" alt="StudySprint Mobile View" width="300" />
 
 Tech Stack & Tools Used
 
